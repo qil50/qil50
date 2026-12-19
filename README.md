@@ -1,75 +1,56 @@
-
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=120&section=header"/>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00bfbf&size=35&center=true&vCenter=true&width=1000&lines=Hello,+My+Name+is+Meshal+Alsubaie!;Be+Welcome!+:%29)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00bfbf&size=32&center=true&vCenter=true&width=1000&lines=Hi,+I'm+Meshal+Alsubaie+%F0%9F%91%8B;IT+%26+Network+Technician+%7C+Kuwait;Network+Security+Track;Building+B2B+SaaS+%26+Mobile+Apps)](https://git.io/typing-svg)
 
-<br>
-
-
-<br>
-
-##
-##
-<h1 align="center"> Languages/Frameworks I'm good at: </h1>
 <p align="center">
-  <code><a href="https://www.python.org/"><img alt="Python" title="Python" src="./assets/python.png" height="42"></a></code>
-<!--   <code><a href="https://flask.palletsprojects.com/en/2.0.x/"><img alt="Flask" title="Flask" src="./assets/flask.png" height="42"></a></code> -->
-<!--   <code><a href="https://fastapi.tiangolo.com/"><img alt="FastAPI" title="FastAPI" src="./assets/fast-api.svg" height="42"></a></code> -->
-<!--   <code><a href="https://www.gnu.org/software/bash"><img alt="Bash" title="Bash" src="./assets/bash.png" height="42"></a></code> -->
-<!--   <code><a href="https://getbootstrap.com"><img alt="Bootstrap" title="Bootstrap" src="./assets/Bootstrap_logo.png" height="42"></a></code> -->
-<!--   <code><a href="https://www.w3.org/Style/CSS/Overview.en.html"><img alt="CSS 3" title="CSS 3" src="./assets/css.png" height="42"></a></code> -->
-  <code><a href="https://github.com/features/actions"><img alt="GitHub Actions" title="GitHub Actions" src="./assets/actions.png" height="42"></a></code>
-  <code><a href="https://en.wikipedia.org/wiki/HTML"><img alt="HTML 5" title="HTML 5" src="./assets/html.png" height="42"></a></code>
-<!--   <code><a href="https://vuejs.org/"><img alt="Vue" title="Vue" src="./assets/vue.png" height="42"></a></code> -->
-  <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img alt="JavaScript" title="JavaScript" src="./assets/js.png" height="42"></a></code>
-  <code><a href="https://daringfireball.net/projects/markdown"><img alt="Markdown" title="Markdown" src="./assets/markdown.png" height="42"></a></code>
-  <code><img width="40" src="https://github.com/LeonardoYz/LeonardoYz/blob/main/assets/figma-logo.png"></code>
+  <a href="https://www.linkedin.com/in/meshal-al-subaie/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://x.com/qil500"><img alt="X" src="https://img.shields.io/badge/@qil500-000000?style=for-the-badge&logo=x&logoColor=white"></a>
 </p>
-<br>
 
+## About me
 
+I work at the intersection of **networking infrastructure** and **product building**.
 
-<div  align="center"> 
-  <div style="display: inline_block"><br>
-    <img align="left" height="350" alt="coding-time" src="code.gif">
-      <h2 align="center">Tools</h2>
-    <img align="center" alt="VSCode-icon" src="https://img.shields.io/badge/-Visual%20Studio%20Code-0D1117?style=for-the-badge&logo=visual-studio-code&logoColor=white&textColor=0D1117">
-    <img align="center" alt="GitHub-icon" src="https://img.shields.io/badge/-GitHub-0D1117?style=for-the-badge&logo=github&labelColor=0D1117">
-    <img align="center" alt="Windows-icon" src="https://img.shields.io/badge/-Windows-0D1117?style=for-the-badge&logo=windows&labelColor=0D1117">
-    <img align="center" alt="Microsoft-Office-icon" src="https://img.shields.io/badge/-microsoft_office-0D1117?style=for-the-badge&logo=microsoft-office&labelColor=0D1117">
-    <h2 align="center">Skills</h2>
-    <img align="center" alt="Html5-icon" src="https://img.shields.io/badge/-html-0D1117?style=for-the-badge&logo=html5&labelColor=0D1117">
-<!--     <img align="center" alt="CSS-icon" src="https://img.shields.io/badge/-css-0D1117?style=for-the-badge&logo=css3&labelColor=0D1117"> -->
-    <img align="center" alt="Git-Icon" src="https://img.shields.io/badge/-Git-0D1117?style=for-the-badge&logo=git&labelColor=0D1117">
-  </div>
-    
-  <h2 align="center">Operative System:</h2>
-    <img align="center" alt="Ubuntu-icon" src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=Ubuntu&logoColor=white&textColor=0D1117">
-    <img align="center" alt="Windows-icon" src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=Windows&logoColor=white&textColor=0D1117">
+- 🛠️ IT & Network Technician at the Ministry of Awqaf & Islamic Affairs, Kuwait
+- 🎓 Diploma in Computer Networks (PAAET), now on a **network security** track
+- 🚀 Building **PM-OS**, a multi-tenant B2B SaaS platform for property management offices
+- 📱 Building mobile apps with **Flutter** and **SwiftUI**
+- 🏠 Running a self-hosted lab: OpenWrt, Docker, Python automation and AI agents
 
+## Featured project
 
-</div>
-  
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
-  />
-  <img
-    alt="github contribution grid snake animation"
-    src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
-  />
-</picture>
+<table>
+  <tr>
+    <td>
+      <a href="https://github.com/qil50/NoSQLProbe"><b>🔍 NoSQLProbe</b></a><br>
+      Python tool for authorized penetration testing of blind NoSQL injection vulnerabilities, with customizable requests and detailed test reports.
+    </td>
+  </tr>
+</table>
 
-<div align="center">  
-</div>
+## Tech stack
 
-##
+**Networking & Security**
 
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![OpenWrt](https://img.shields.io/badge/OpenWrt-00B5E2?style=for-the-badge&logo=openwrt&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
+**Infrastructure & Automation**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+**Mobile & Web**
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=120&section=footer"/>
